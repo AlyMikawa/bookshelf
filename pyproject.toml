@@ -9,8 +9,8 @@ description = "A local snapshot and backup manager for directories."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-authors = [{ name = "Bookshelf contributors" }]
-keywords = ["backup", "snapshot", "restore", "cli"]
+authors = [{ name = "AlyMikawa" }]
+keywords = ["backup", "snapshot", "restore", "cli", "manager", "history"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
